@@ -1,12 +1,11 @@
-# 👋 Hey, I'm Rk Moni!
+<!-- ═══════════════ HEADER ═══════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:FF8A00,50:FF4B91,100:7B61FF&height=260&section=header&text=Rk%20Moni&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Developer%20%E2%80%A2%20Creator%20%E2%80%A2%20Tech%20Enthusiast&descAlignY=62&descSize=20" width="100%"/>
+</p>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=800&color=FF8A00&center=true&vCenter=true&width=650&lines=Web+Developer+%F0%9F%92%BB;App+Development+Enthusiast+%F0%9F%93%B1;AI+%26+Automation+Explorer+%F0%9F%A4%96;Digital+Content+Creator+%F0%9F%8E%AC;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=700&color=FF8A00&center=true&vCenter=true&width=700&height=50&lines=Hey+there!+I'm+Rk+Moni+%F0%9F%91%8B;Web+Developer+%F0%9F%92%BB;App+Development+Enthusiast+%F0%9F%93%B1;AI+%26+Automation+Explorer+%F0%9F%A4%96;Digital+Content+Creator+%F0%9F%8E%AC;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Typing SVG" />
 </h3>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8A00,50:FF4B91,100:7B61FF&height=180&section=header&text=Rk%20Moni&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Creator%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=17" width="100%"/>
-</p>
 
 <p align="center">
   <a href="https://www.rkmoni.com"><img src="https://img.shields.io/badge/Website-FF8A00?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
@@ -15,116 +14,185 @@
   <a href="https://www.facebook.com/rkmoniofficial"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
 </p>
 
----
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rkmoni&label=PROFILE%20VIEWS&color=FF8A00&style=flat-square" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/rkmoni?style=flat-square&color=FF4B91&logo=github" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/rkmoni?style=flat-square&color=7B61FF&logo=github" alt="Stars"/>
+</p>
 
-## 🚀 About Me
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-I'm **Md. Moniruzzaman Moni**, professionally known as **Rk Moni**, a technology enthusiast, aspiring developer, and digital content creator from Bangladesh.
+## ✨ About Me
+
+<table>
+<tr>
+<td width="62%" valign="top">
+
+I'm **Md. Moniruzzaman Moni**, professionally known as **Rk Moni** — a technology enthusiast, aspiring developer, and digital content creator from Bangladesh 🇧🇩
 
 I enjoy exploring modern technologies, building digital experiences, experimenting with AI, and creating useful content that helps people learn and grow.
 
-- 💻 Exploring **Web Development & Frontend Engineering**
-- 📱 Interested in **Mobile App & Application Development**
-- ⚙️ Learning **Software Development & Automation**
-- 🤖 Exploring **Artificial Intelligence & AI-powered Development**
-- 🎨 Creating modern, responsive, and user-friendly interfaces
-- 🎬 Producing technology-focused digital content and tutorials
-- 🌱 Constantly learning, experimenting, and building new things
+> 🎯 **My Goal:** &nbsp;`Learn` → `Build` → `Create` → `Innovate`
 
-**My Goal:** Learn, Build, Create, and Innovate.
+</td>
+<td width="38%" valign="top">
 
-## 💻 Development Interests
+```yaml
+name: Rk Moni
+role: Developer & Creator
+location: Bangladesh 🇧🇩
+focus:
+  - Web & Frontend
+  - Mobile Apps
+  - AI & Automation
+  - Tech Content
+status: Always building 🚀
+```
+
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════ INTERESTS ═══════════════ -->
+## 💡 What I Do
 
 <p align="center">
-  <img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-FF8A00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/APP%20DEVELOPMENT-7B61FF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SOFTWARE%20DEVELOPMENT-00BFA6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/AI%20%26%20AUTOMATION-FF4B91?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/CONTENT%20CREATION-2196F3?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-FF8A00?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/APP%20DEVELOPMENT-7B61FF?style=for-the-badge&logo=android&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SOFTWARE%20DEV-00BFA6?style=for-the-badge&logo=gnubash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI%20%26%20AUTOMATION-FF4B91?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CONTENT%20CREATION-2196F3?style=for-the-badge&logo=youtube&logoColor=white"/>
 </p>
 
-| Area | Focus |
-|---|---|
-| 🌐 Web Development | Websites, Responsive UI, Frontend Development |
-| 📱 App Development | Android Apps, Mobile Applications |
-| ⚙️ Software Development | Programming, Tools, Automation |
-| 🤖 AI Development | Generative AI, AI Tools, AI Workflows |
-| 🎨 UI/UX Design | Modern Interfaces, User Experience |
-| 🎬 Content Creation | Tech Videos, Tutorials, Digital Media |
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h3>🌐 Web Development</h3>
+      <sub>Websites • Responsive UI • Frontend</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>📱 App Development</h3>
+      <sub>Android Apps • Mobile Applications</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>⚙️ Software Development</h3>
+      <sub>Programming • Tools • Automation</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>🤖 AI Development</h3>
+      <sub>Generative AI • AI Tools • Workflows</sub>
+    </td>
+    <td align="center">
+      <h3>🎨 UI/UX Design</h3>
+      <sub>Modern Interfaces • User Experience</sub>
+    </td>
+    <td align="center">
+      <h3>🎬 Content Creation</h3>
+      <sub>Tech Videos • Tutorials • Digital Media</sub>
+    </td>
+  </tr>
+</table>
 
+<!-- ═══════════════ TECH STACK ═══════════════ -->
 ## 🛠️ Tech Stack & Tools
 
-### 🌐 Web Development
-
+<details open>
+<summary><b>🌐 Web Development</b></summary>
+<br/>
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,wordpress,blogger"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,wordpress,blogger&theme=dark"/>
 </p>
+</details>
 
-### 📱 App & Software Development
-
+<details open>
+<summary><b>📱 App & Software Development</b></summary>
+<br/>
 <p>
-  <img src="https://skillicons.dev/icons?i=androidstudio,java,kotlin,python,git,github"/>
+  <img src="https://skillicons.dev/icons?i=androidstudio,java,kotlin,python,git,github&theme=dark"/>
 </p>
+</details>
 
-### 🤖 AI & Development Assistants
-
+<details open>
+<summary><b>🤖 AI & Development Assistants</b></summary>
+<br/>
 <p>
   <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white"/>
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
 </p>
+</details>
 
-### 🎬 Content Creation & Video Editing
-
+<details open>
+<summary><b>🎬 Content Creation & Video Editing</b></summary>
+<br/>
 <p>
-  <img src="https://skillicons.dev/icons?i=ae,pr,ps"/>
+  <img src="https://skillicons.dev/icons?i=ae,pr,ps&theme=dark"/>
   <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white"/>
   <img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white"/>
 </p>
+</details>
 
-### 🧰 Development Environment
-
+<details open>
+<summary><b>🧰 Development Environment</b></summary>
+<br/>
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,cloudflare,firebase"/>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,cloudflare,firebase&theme=dark"/>
 </p>
+</details>
 
+<!-- ═══════════════ CURRENT FOCUS ═══════════════ -->
 ## 🎯 Current Focus
 
-- Building and improving my personal website — [Rk Moni](https://www.rkmoni.com)
-- Exploring modern HTML, CSS & JavaScript development
-- Customizing Blogger themes and building reusable web components
-- Learning mobile application development
-- Exploring AI-powered video production and automation
-- Developing creative digital projects using modern tools
+| | |
+|:---|:---|
+| 🔭 **Building** | My personal website — [rkmoni.com](https://www.rkmoni.com) |
+| 🧪 **Exploring** | Modern HTML, CSS & JavaScript |
+| 🎨 **Customizing** | Blogger themes & reusable web components |
+| 📱 **Learning** | Mobile application development |
+| 🎬 **Experimenting** | AI-powered video production & automation |
+| 🚀 **Creating** | Creative digital projects with modern tools |
 
+<!-- ═══════════════ PROJECTS ═══════════════ -->
 ## 🌟 Featured Projects
 
-### 🌐 Rk Moni — Personal Website
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Rk Moni — Personal Website</h3>
+      <p>My personal technology platform featuring AI tools, web development, mobile apps, tutorials, and digital discoveries.</p>
+      <a href="https://www.rkmoni.com"><img src="https://img.shields.io/badge/Visit%20Website-FF8A00?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎬 TrickShare — Tech & AI Content</h3>
+      <p>A digital content initiative focused on AI tools, useful websites, mobile applications, technology tutorials, and practical digital solutions.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🧪 Experimental Projects</h3>
+      <p>Exploring creative ideas through web interfaces, JavaScript tools, AI workflows, automation, and video production.</p>
+    </td>
+  </tr>
+</table>
 
-My personal technology platform featuring AI tools, web development, mobile apps, tutorials, and digital discoveries.
-
-🔗 [Visit Website](https://www.rkmoni.com)
-
-### 🎬 TrickShare — Technology & AI Content
-
-A digital content initiative focused on AI tools, useful websites, mobile applications, technology tutorials, and practical digital solutions.
-
-### 🧪 Experimental Projects
-
-Exploring creative ideas through web interfaces, JavaScript tools, AI workflows, automation, and video production.
-
----
-
+<!-- ═══════════════ STATS ═══════════════ -->
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rkmoni&show_icons=true&theme=radical&hide_border=true&include_all_commits=true"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rkmoni&layout=compact&theme=radical&hide_border=true"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rkmoni&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&title_color=FF8A00&icon_color=FF4B91&ring_color=7B61FF"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rkmoni&layout=compact&theme=tokyonight&hide_border=true&title_color=FF8A00"/>
 </p>
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=rkmoni&theme=radical&hide_border=true"/>
+  <img width="75%" src="https://streak-stats.demolab.com?user=rkmoni&theme=tokyonight&hide_border=true&ring=FF8A00&fire=FF4B91&currStreakLabel=FF8A00"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rkmoni&bg_color=0D1117&color=FF8A00&line=FF4B91&point=7B61FF&area=true&area_color=FF4B91&hide_border=true" alt="Activity Graph"/>
 </p>
 
 ## 🐍 Contribution Activity
@@ -133,6 +201,7 @@ Exploring creative ideas through web interfaces, JavaScript tools, AI workflows,
   <img src="https://raw.githubusercontent.com/rkmoni/rkmoni/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
 </p>
 
+<!-- ═══════════════ CONNECT ═══════════════ -->
 ## 🤝 Connect With Me
 
 <p align="center">
@@ -143,21 +212,17 @@ Exploring creative ideas through web interfaces, JavaScript tools, AI workflows,
 </p>
 
 <p align="center">
-  📧 <b>contact@rkmoni.com</b>
-  <br/>
-  🌐 <b>www.rkmoni.com</b>
+  📧 <b>contact@rkmoni.com</b> &nbsp;•&nbsp; 🌐 <b>www.rkmoni.com</b>
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<h3 align="center">⚡ Learn • Build • Create • Innovate</h3>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B61FF,50:FF4B91,100:FF8A00&height=110&section=footer"/>
-</p>
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF4B91&center=true&vCenter=true&width=500&lines=%E2%9A%A1+Learn+%E2%80%A2+Build+%E2%80%A2+Create+%E2%80%A2+Innovate" alt="Tagline"/>
+</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rkmoni&label=PROFILE%20VIEWS&color=FF8A00&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B61FF,50:FF4B91,100:FF8A00&height=120&section=footer&animation=twinkling"/>
 </p>
 
 <p align="center">
